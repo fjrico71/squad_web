@@ -1,0 +1,20 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+---
+
+<BaseLayout title="Squad Web">
+  <a class="skip-link" href="#main">Saltar al contenido principal</a>
+  <SiteHeader />
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Desarrollo web</p>
+        <h1>Construimos productos digitales listos para crecer</h1>
+        <p class="lead">Estructura clara, estilos mantenibles y base preparada para escalar con Astro.</p>
+        <a class="button" href="#contacto">Hablemos</a>
+      </div>
+    </section>
+  </main>
+</BaseLayout>
